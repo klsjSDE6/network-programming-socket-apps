@@ -251,7 +251,7 @@ def build() -> Path:
          indent=1.2)
     para(doc, "git remote add origin https://github.com/klsjSDE6/network-programming-socket-apps.git",
          10, False, GRAY, indent=1.2)
-    para(doc, "git push -u origin master", 10, False, GRAY, indent=1.2)
+    para(doc, "git push -u origin main", 10, False, GRAY, indent=1.2)
 
     # ---------------- 二、开发工具与技术 ----------------
     doc.add_heading("二、开发工具与技术", level=1)
