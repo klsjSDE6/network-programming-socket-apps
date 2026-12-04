@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# 运行产物
+file_transfer/received/
+tests/_work/
+.chrome-profile/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*.docx
+
+# 打包产物
+*.zip
+# 截图用的演示文件（脚本会自动生成）
+screenshots/_demo/
